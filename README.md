@@ -109,7 +109,7 @@ Get-Help .\LeaveCLI.ps1 -Full
 
 ## Configuration
 
-`LeaveCLI.config.json` lives next to the script and is **not committed to git** (see `.gitignore`) since it holds personal data. Use [`LeaveCLI.config.example.json`](LeaveCLI.config.example.json) as a reference, or just run the script once and let the setup wizard create it for you.
+`LeaveCLI.config.json` lives next to the script and holds your personal data (start date, entitlement, days taken). It's created automatically by the setup wizard the first time you run the script.
 
 ```json
 {

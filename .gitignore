@@ -1,3 +1,0 @@
-# Personal leave data - each user creates their own via the first-run
-# setup wizard (or by copying LeaveCLI.config.example.json).
-LeaveCLI.config.json
